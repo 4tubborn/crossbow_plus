@@ -13,7 +13,7 @@ Develop in 1.21.11
 
 ### Special Projectiles
 
-* Tnt, shulker bullets, wind charges, fireballs, end pearls, potions, spawn eggs and more! They can be shot as special entities, just like you use them!
+* TNT, shulker bullets, wind charges, fireballs, end pearls, potions, spawn eggs and more! They can be shot as special entities, just like you use them!
 
 ### Bundles
 
@@ -28,7 +28,7 @@ Develop in 1.21.11
 * Add Damage - add arrow damage.
 * Reduce Damage - reduce arrow damage.
 * Headwear - blocks will be worn over mob's head.
-* Explosive - tnt will explode immediately.
+* Explosive - TNT will explode immediately.
 
 ## Usage
 
