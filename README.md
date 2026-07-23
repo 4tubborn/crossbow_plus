@@ -2,8 +2,8 @@
 
 A Minecraft datapack that modifies the logic of crossbows.
 
-* supported versions: 1.21.5-1.21.10
-* develop in 1.21.11
+Supported versions: 1.21.5-1.21.10<br>
+Develop in 1.21.11
 
 ## Features
 
@@ -13,11 +13,11 @@ A Minecraft datapack that modifies the logic of crossbows.
 
 ### More Special Projectiles
 
-* Tnt, shulker bullets, wind charges, fireballs, end pearls, potions, spawn eggs and more! They can be shot as special entities, what a great deal of fun!
+* Tnt, shulker bullets, wind charges, fireballs, end pearls, potions, spawn eggs and more! They can be shot as special entities, just like you use them!
 
 ### Bundles
 
-* Now you can charge projectiles from a bundle!
+* You can charge projectiles from a bundle!
 
 ### Compatible
 
@@ -25,11 +25,12 @@ A Minecraft datapack that modifies the logic of crossbows.
 
 ### New enchantments
 
-* Add damage - add arrow damage.
-* Reduce damage - reduce arrow damage.
-* Headwear - blocks will be worn over the head.
-* Instataneous explosion - tnt will explode immediately.
+* Add Damage - add arrow damage.
+* Reduce Damage - reduce arrow damage.
+* Headwear - blocks will be worn over mob's head.
+* Explosive - tnt will explode immediately.
 
 ## Usage
 
-* I
+* Pick items on offhand as projectiles of the crossbow.
+* In survival, ensure there is at least 1 arrow in your inventory.
