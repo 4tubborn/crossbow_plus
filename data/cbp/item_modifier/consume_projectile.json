@@ -1,0 +1,38 @@
+{
+    "function": "sequence",
+    "functions": [
+        {
+            "function": "filtered",
+            "item_filter": {
+                "items": "flint_and_steel"
+            },
+            "modifier": {
+                "function":"set_damage","add":true,"damage":-0.015625
+            }
+        },
+        {
+            "function": "filtered",
+            "item_filter": {
+                "items": "#cbp:returnable_buckets"
+            },
+            "modifier": {
+                "function":"set_item","item":"bucket"
+            }
+        },
+        {
+            "function": "set_count",
+            "conditions": [{
+                "condition": "inverted",
+                "term": {
+                    "condition": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "equipment": {"offhand": {"items": "#cbp:special_consumables"}}
+                    }
+                }
+            }],
+            "add": true,
+            "count": -1
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "function": "sequence",
+    "functions": [
+        {
+            "function": "filtered",
+            "item_filter": {
+                "items": "flint_and_steel"
+            },
+            "on_pass": {
+                "function":"set_damage","add":true,"damage":-0.015625
+            },
+            "on_fail": {
+                "function": "filtered",
+                "item_filter": {
+                    "items": "#cbp:returnable_buckets"
+                },
+                "on_pass": {
+                    "function":"set_item","item":"bucket"
+                },
+                "on_fail": {
+                    "function": "set_count",
+                    "add": true,
+                    "count": -1
+                }
+            }
+        }
+    ]
+}

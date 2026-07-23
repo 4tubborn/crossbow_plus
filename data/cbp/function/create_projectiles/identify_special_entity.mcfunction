@@ -1,3 +1,4 @@
+scoreboard players reset #success cbp.success
 execute store success score #success cbp.success run function cbp:create_projectiles/mid_identify/special_entity with storage cbp tmp_projectile_id
 execute if score #success cbp.success matches 1 run return run function cbp:create_projectiles/create_special_entity with storage cbp tmp_projectile_id
 execute store success score #success cbp.success run function cbp:create_projectiles/mid_identify/egg with storage cbp tmp_projectile_id

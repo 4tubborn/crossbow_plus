@@ -11,8 +11,6 @@ execute if data storage cbp {"tmp_create_cmd":3} run return run function cbp:cre
 execute if data storage cbp {"tmp_create_cmd":4} run return run function cbp:create_projectiles/create_spawn_egg with storage cbp tmp_projectile_id
 #生成falling_block，然后再对特殊projectile处理
 
-
-
 function cbp:create_projectiles/mid with storage cbp tmp_projectile_id
 
 data modify entity @n[type=falling_block,tag=item_projectiles,distance=..5] Motion set from entity @s Motion
