@@ -11,7 +11,7 @@ Develop in 1.21.11
 
 * All blocks and items can be charged into crossbows!
 
-### More Special Projectiles
+### Special Projectiles
 
 * Tnt, shulker bullets, wind charges, fireballs, end pearls, potions, spawn eggs and more! They can be shot as special entities, just like you use them!
 
