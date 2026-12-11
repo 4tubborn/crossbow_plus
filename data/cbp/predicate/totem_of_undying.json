@@ -2,8 +2,10 @@
     "condition": "entity_properties",
     "entity":"this",
     "predicate": {
-        "nbt": {
-            "Item":{"id":"minecraft:totem_of_undying"}
+        "slots": {
+            "contents": {
+                "items": "totem_of_undying"
+            }
         }
     }
 }

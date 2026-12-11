@@ -12,7 +12,7 @@ execute unless data entity @s SelectedItem.components."minecraft:charged_project
 execute unless items entity @s weapon.offhand * run return run item modify entity @s weapon.mainhand {function:"set_components",components:{custom_data:{ignore:true}}}
 execute if items entity @s weapon.offhand #cbp:vanilla_projectiles run return run item modify entity @s weapon.mainhand {function:"set_components",components:{custom_data:{ignore:true}}}
 #更新弩的charged_projectiles组件
-execute unless items entity @s weapon.mainhand crossbow[custom_data~{ignore:true}] if items entity @s weapon.offhand #bundles run return run function cbp:modify_player/apply_projectiles with entity @s equipment.offhand.components."minecraft:bundle_contents"[0]
-execute unless items entity @s weapon.mainhand crossbow[custom_data~{ignore:true}] run return run function cbp:modify_player/apply_projectiles with entity @s equipment.offhand
+execute unless items entity @s weapon.mainhand crossbow[custom_data~{ignore:true}] if items entity @s weapon.offhand #bundles run return run function cbp:modify_player/copy/bundle
+execute unless items entity @s weapon.mainhand crossbow[custom_data~{ignore:true}] run return run function cbp:modify_player/copy/offhand
 
 #say "cannot motify component"

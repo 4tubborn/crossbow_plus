@@ -1,0 +1,1 @@
+data modify storage cbp cache.falling_block.TileEntityData.CustomName set from storage cbp tmp_projectile_id.components."minecraft:custom_name"

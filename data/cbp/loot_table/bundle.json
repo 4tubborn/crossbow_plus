@@ -1,0 +1,31 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "slots",
+                    "slot_source": {
+                        "type": "limit_slots",
+                        "limit": 1,
+                        "slot_source": {
+                            "type": "contents",
+                            "component": "bundle_contents",
+                            "slot_source": {
+                                "type": "slot_range",
+                                "slots": "weapon.offhand",
+                                "source": "this"
+                            }
+                        }
+                    },
+                    "functions": [
+                        {
+                            "function": "limit_count",
+                            "limit": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

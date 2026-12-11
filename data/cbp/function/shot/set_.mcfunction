@@ -1,3 +1,8 @@
+#用于 after_action/entity
+data modify storage cbp merge_data.Owner set from entity @s UUID
+data modify storage cbp merge_data.owner set from storage cbp merge_data.Owner
+data modify storage cbp merge_data.Thrower set from storage cbp merge_data.Owner
+
 execute if data storage cbp {"tmp_projectile_id":{"id":"minecraft:water_bucket"}} run return run data modify storage cbp tmp_projectile_id.id set value "minecraft:water"
 execute if data storage cbp {"tmp_projectile_id":{"id":"minecraft:lava_bucket"}} run return run data modify storage cbp tmp_projectile_id.id set value "minecraft:lava"
 execute if data storage cbp {"tmp_projectile_id":{"id":"minecraft:fire_charge"}} run return run data modify storage cbp tmp_projectile_id.id set value "minecraft:small_fireball"

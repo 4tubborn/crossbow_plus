@@ -1,0 +1,1 @@
+$summon falling_block ^ ^ ^ {"BlockState":{"Name":"$(id)"},"Tags":["item_projectiles"],TileEntityData:{components:$(components)}}

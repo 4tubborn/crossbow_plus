@@ -1,0 +1,1 @@
+execute as @e[type=item,tag=cbp.vehicle,predicate=cbp:on_ground] run kill @s

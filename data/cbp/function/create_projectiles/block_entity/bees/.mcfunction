@@ -1,1 +1,1 @@
-data modify entity @n[type=falling_block,tag=item_projectiles,distance=..5] TileEntityData.bees set from storage cbp tmp_projectile_id.components."minecraft:bees"
+data modify storage cbp cache.falling_block.TileEntityData.bees set from storage cbp tmp_projectile_id.components."minecraft:bees"

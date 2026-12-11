@@ -1,8 +1,7 @@
 {
     "values":[
-
-        "cbp:after_action/rm_tmp_entity",
+        "cbp:after_action/crystal/kill",
         "cbp:after_action/headwear/headwear_entity",
-        "cbp:after_action/undying/undying_detect"
+        "cbp:after_action/undying/tick"
     ]
 }

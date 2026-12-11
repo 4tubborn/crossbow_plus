@@ -1,0 +1,28 @@
+{
+    "function": "sequence",
+    "functions": [
+        {
+            "function": "set_loot_table",
+            "name": "cbp:offhand",
+            "type": "banner"
+        },
+        {
+            "function": "set_loot_table",
+            "name": "cbp:bundle",
+            "type": "banner",
+            "conditions": [
+                {
+                    "condition": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "equipment": {
+                            "offhand": {
+                                "items": "#minecraft:bundles"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
