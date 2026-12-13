@@ -27,7 +27,7 @@ A Minecraft data pack that expands the functionality of crossbows.
 
 - **Reduce Damage** – Reduces arrow damage.
 - **Headwear** – Equips blocks on the heads of mobs.
-- **Explosive** – Causes TNT to explode immediately.
+- **Explosive** – Causes TNT and end crystals to explode immediately.
 
 ## Usage
 

@@ -5,7 +5,7 @@ execute as @n[type=text_display,tag=cbp.ray] at @s run tp @s ~ ~ ~ facing 0.0 0.
 #tag @n[type=text_display,tag=cbp.tmp_ray] add cbp.ray
 #tag @n[type=text_display,tag=cbp.tmp_ray] remove cbp.tmp_ray
 
-scoreboard players set @n[type=text_display,tag=cbp.ray] cbp.ray_steps 0
+#scoreboard players set @n[type=text_display,tag=cbp.ray] cbp.ray_steps 0
 
 kill @s
 

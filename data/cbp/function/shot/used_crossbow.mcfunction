@@ -9,6 +9,8 @@ tag @s add cbp.player
 
 scoreboard players reset #headwear cbp.tmp
 scoreboard players reset #explosive cbp.tmp
+data remove storage cbp cache
+
 execute if items entity @s weapon.mainhand crossbow[enchantments~[{enchantments:"cbp:headwear"}]] run scoreboard players set #headwear cbp.tmp 1
 execute if items entity @s weapon.mainhand crossbow[enchantments~[{enchantments:"cbp:instantaneous_explosion"}]] run scoreboard players set #explosive cbp.tmp 1
 
