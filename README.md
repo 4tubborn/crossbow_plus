@@ -1,35 +1,35 @@
 # Crossbow Plus
 
-A Minecraft datapack that modifies the logic of crossbows.
+A Minecraft data pack that expands the functionality of crossbows.
 
-Supported versions: 1.21.5-1.21.10<br>
-Develop in 1.21.11
+**Supported versions:** 1.21.5–26.2  
+**Developed on:** 1.21.11
 
 ## Features
 
 ### More Projectiles
 
-* All blocks and items can be charged into crossbows!
+- All blocks and items can be loaded into crossbows as projectiles!
 
 ### Special Projectiles
 
-* TNT, shulker bullets, wind charges, fireballs, end pearls, potions, spawn eggs and more! They can be shot as special entities, just like you use them!
+- TNT, shulker bullets, wind charges, fireballs, ender pearls, potions, spawn eggs, and more can be fired as special projectiles with their corresponding behaviors!
 
 ### Bundles
 
-* You can charge projectiles from a bundle!
+- Load projectiles directly from bundles!
 
-### Compatible
+### Enchantment Compatibility
 
-* Projectiles are compatible with inifinity, multishot enchantments!
+- Custom projectiles are compatible with the Infinity and Multishot enchantments!
 
-### New enchantments
+### New Enchantments
 
-* Reduce Damage - reduce arrow damage.
-* Headwear - blocks will be worn over mob's head.
-* Explosive - TNT will explode immediately.
+- **Reduce Damage** – Reduces arrow damage.
+- **Headwear** – Equips blocks on the heads of mobs.
+- **Explosive** – Causes TNT to explode immediately.
 
 ## Usage
 
-* Pick items on offhand as projectiles of the crossbow.
-* In survival, ensure there is at least 1 arrow in your inventory.
+- Hold the item you want to use as a projectile in your offhand.
+- In Survival mode, make sure you have at least one arrow in your inventory.
