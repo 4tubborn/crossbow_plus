@@ -7,7 +7,7 @@ item modify entity @s weapon.mainhand {function:"set_components",components:{cus
 #生存模式的处理
 execute as @s[gamemode=creative] run return 1
 
-execute if items entity @s weapon.mainhand crossbow[enchantments~[{enchantments:infinity}]] run return fail
+execute if items entity @s weapon.mainhand crossbow[enchantments~[{enchantments:infinity}]] run return 1
 #不论消耗什么箭矢，返回的都是普通箭矢（bug）
 give @s arrow
 execute if items entity @s weapon.offhand #bundles run return run function cbp:modify_player/modify_bundle with entity @s equipment.offhand.components."minecraft:bundle_contents".[0]

@@ -1,7 +1,7 @@
 {
     "values":[
         "cbp:after_action/crystal/kill",
-        "cbp:after_action/headwear/headwear_entity",
+        "cbp:after_action/headwear/tick",
         "cbp:after_action/undying/tick"
     ]
 }

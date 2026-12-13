@@ -7,5 +7,5 @@ function cbp:shot/set_
 
 #data modify storage cbp tmp_projectile_id.id set string storage cbp tmp_projectile_id.id 10
 
-#只在发射后移除，但切换到非弩物品时仍不会移除（神秘bug）
+#只在发射后移除，但切换到非弩物品时仍不会移除
 $data remove storage cbp projectile_id."$(UUID)"
