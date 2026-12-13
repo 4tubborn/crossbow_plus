@@ -25,7 +25,6 @@ Develop in 1.21.11
 
 ### New enchantments
 
-* Add Damage - add arrow damage.
 * Reduce Damage - reduce arrow damage.
 * Headwear - blocks will be worn over mob's head.
 * Explosive - TNT will explode immediately.
